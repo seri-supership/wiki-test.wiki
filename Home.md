@@ -1,13 +1,15 @@
-Welcome to the wiki-test wiki!
-
-```uml
-@startuml
-User -> (Start)
-User --> (Use the application) : A small label
-
-:Main Admin: ---> (Use the application) : This is\nyet another\nlabel
-@enduml
+#Update.rb概要
+update.rbとは、adsvrに案件情報を送信するためのバッチの総称です。
+```mermaid
+graph TD
+    gen[Generator]
+    rgn[Regenerator]
+    ext[Extract]
+    res[Resume]
+    gen-->ext
+    ext-->res
 ```
+
 
 # test
 ```mermaid
