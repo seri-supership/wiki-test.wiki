@@ -1,14 +1,36 @@
 #Update.rb概要
-update.rbとは、adsvrに案件情報を送信するためのバッチの総称です。
+update.rbとは、adsvrに案件情報を伝達するためのバッチ群の総称です。
 ```mermaid
-graph TD
-    gen[Generator]
-    rgn[Regenerator]
-    ext[Extract]
-    res[Resume]
+graph LR
+	wo[Weborder]
+    pg[postgre]
+    subgraph wj
+        gen[Generator]
+        reg[Regenerator]
+    end
+    subgraph wb
+        ext[Extract]
+        res[Resume]
+    end
+    subgraph adsvr
+        tc[TokyoCabinet]
+        ads[soadsvr]
+    end
+    wo-->pg
+    pg-->gen
+    pg-->ext
+    pg-->reg
     gen-->ext
+    reg-->ext
     ext-->res
+    res-->tc
+    tc-->ads
 ```
+
+##Generator
+##Regenerator
+##Extract
+##Resume
 
 
 # test
