@@ -28,8 +28,11 @@ graph LR
 ```
 
 ##Generator
+
 ##Regenerator
+
 ##Extract
+
 ##Resume
 
 
