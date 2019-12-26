@@ -1,4 +1,4 @@
-#Update.rb概要
+# Update.rb概要
 update.rbとは、adsvrに案件情報を伝達するためのバッチ群の総称です。
 ```mermaid
 graph LR
@@ -27,13 +27,10 @@ graph LR
     tc-->ads
 ```
 
-##Generator
-
-##Regenerator
-
-##Extract
-
-##Resume
+## Generator
+## Regenerator
+## Extract
+## Resume
 
 
 # test
