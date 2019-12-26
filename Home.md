@@ -9,7 +9,8 @@ User --> (Use the application) : A small label
 @enduml
 ```
 
-```
+# test
+```mermaid
 sequenceDiagram
   A->> B: Query
   B->> C: Forward query
@@ -18,7 +19,7 @@ sequenceDiagram
   B->> A: Forward response
 ```
 
-
+# test
 ```mermaid
 graph TB
     c1-->a2
