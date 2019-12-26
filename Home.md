@@ -1,6 +1,6 @@
 Welcome to the wiki-test wiki!
 
-```
+```uml
 @startuml
 User -> (Start)
 User --> (Use the application) : A small label
