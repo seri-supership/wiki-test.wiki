@@ -23,10 +23,25 @@ gantt
     49-56: 49, 56
 ```
 
-    title ExtractとResumeの実行タイムライン
-    dateFormat  mm
-    axisFormat  
+```mermaid
+graph LR
+    subgraph postgre
+    	pg[some tables]
+        adsvr_schedules
+    end
+    res(Resume)
+    rtch[runtime tch]
+    stch[schedule tch]
+    push[push.msgpack.tar]
+    partial["partial.tar(adsvr別データ)"]
 
-    section Extract
-    08-15: e1, 08, 15
-    10-20: e2, 10, 20
+    etch[extract tch]-->res
+    pg-->res
+    res-->pg
+    res-->|Pushした案件予算など|adsvr_schedules
+    res-->rtch
+    rtch-->res
+    res-->stch
+    stch-->res
+    res-->push
+```
