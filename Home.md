@@ -33,7 +33,7 @@ graph LR
     rtch[runtime tch]
     stch[schedule tch]
     push[push.msgpack.tar]
-    partial["partial.tar(adsvr別データ)"]
+    partial["partial.tar\n(adsvr別データ)"]
 
     etch[extract tch]-->res
     pg-->res
