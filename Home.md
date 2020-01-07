@@ -4,6 +4,6 @@ gantt
     dateFormat  mm
 
     section Extract
-    first   :a1, 0, 5
-    second  :a2, after a1, 20
+    first   :a1, 0d, 5d
+    second  :a2, after a1, 20d
 ```
