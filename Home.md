@@ -10,13 +10,13 @@ gantt
     38-44: 38, 44
     53-59: 53, 59
 
-    section Resume1
+    section Resume(Lane1)
     00-07: 00, 07
     15-22: 15, 22
     30-37: 30, 37
     45-52: 45, 52
 
-    section Resume2
+    section Resume(Lane2)
     04-11: 04, 11
     19-26: 19, 26
     34-41: 34, 41
