@@ -2,6 +2,7 @@
 gantt
     title ExtractとResumeの実行タイムライン
     dateFormat  mm
+    scale %M
 
     section Extract
     first   :a1, 0m, 5m
