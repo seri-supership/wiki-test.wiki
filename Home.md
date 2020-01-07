@@ -5,6 +5,6 @@ gantt
     axisFormat  %M
 
     section Extract
-    first   :a1, 0mm, 5mm
-    second  :a2, after a1, 20mm
+    8-15: 8mm, 6mm
+    23-30: 23mm, 6mm
 ```
