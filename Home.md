@@ -5,8 +5,8 @@ gantt
     axisFormat  %M
 
     section Extract
-    08-15: e1, after r1, 14mm
+    08-15: e1, 8m, 15m
 
     section Resume
-    00-07: r1, 0mm, 8mm
+    00-07: r1, 0m, 8m
 ```
