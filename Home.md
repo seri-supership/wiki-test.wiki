@@ -11,7 +11,7 @@ gantt
 
     title ExtractとResumeの実行タイムライン
     dateFormat  mm
-    axisFormat  %M
+    axisFormat  
 
     section Extract
     08-15: e1, 08, 15
